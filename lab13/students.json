@@ -1,0 +1,14 @@
+[
+  { "studentId": 1001, "name": "Aidar", "group": "IS-31", "year": 3 },
+  { "studentId": 1002, "name": "Dana", "group": "IS-32", "year": 3 },
+  { "studentId": 1003, "name": "Alina", "group": "IS-31", "year": 3 },
+  { "studentId": 1004, "name": "Bakhyt", "group": "IS-33", "year": 2 },
+  { "studentId": 1005, "name": "Camilla", "group": "IS-32", "year": 3 },
+  { "studentId": 1006, "name": "Dias", "group": "IS-31", "year": 4 },
+  { "studentId": 1007, "name": "Elena", "group": "IS-34", "year": 2 },
+  { "studentId": 1008, "name": "Farida", "group": "IS-32", "year": 3 },
+  { "studentId": 1009, "name": "Gani", "group": "IS-33", "year": 4 },
+  { "studentId": 1010, "name": "Hassan", "group": "IS-31", "year": 3 },
+  { "studentId": 1011, "name": "Indira", "group": "IS-34", "year": 2 },
+  { "studentId": 1012, "name": "Jasmin", "group": "IS-32", "year": 3 }
+]

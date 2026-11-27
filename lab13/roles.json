@@ -1,0 +1,35 @@
+[
+  {
+    "role": "studentViewer",
+    "privileges": [
+      {
+        "resource": { "db": "university_lab13", "collection": "students" },
+        "actions": ["find"]
+      }
+    ],
+    "roles": [],
+    "description": "Только чтение рабочей коллекции students"
+  },
+  {
+    "role": "studentRegistrar",
+    "privileges": [
+      {
+        "resource": { "db": "university_lab13", "collection": "students" },
+        "actions": ["find", "insert", "update", "remove"]
+      }
+    ],
+    "roles": [],
+    "description": "Чтение и запись только students (editor)"
+  },
+  {
+    "role": "eventAuditor",
+    "privileges": [
+      {
+        "resource": { "db": "university_lab13", "collection": "audit_events" },
+        "actions": ["find"]
+      }
+    ],
+    "roles": [],
+    "description": "Только чтение журнала audit_events"
+  }
+]

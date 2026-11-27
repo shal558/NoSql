@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "user": "viewer13",
+    "action": "db.students.findOne({studentId:1001})",
+    "expected": "Успех",
+    "actual": "Документ получен",
+    "result": "Позитивный тест OK",
+    "type": "positive"
+  },
+  {
+    "id": 2,
+    "user": "viewer13",
+    "action": "db.students.insertOne({studentId:1099})",
+    "expected": "Unauthorized",
+    "actual": "Unauthorized",
+    "result": "Негативный тест OK",
+    "type": "negative"
+  },
+  {
+    "id": 3,
+    "user": "viewer13",
+    "action": "db.grades.findOne({studentId:1001})",
+    "expected": "Unauthorized",
+    "actual": "Unauthorized",
+    "result": "Негативный тест OK",
+    "type": "negative"
+  },
+  {
+    "id": 4,
+    "user": "viewer13",
+    "action": "db.audit_events.findOne()",
+    "expected": "Unauthorized",
+    "actual": "Unauthorized",
+    "result": "Негативный тест OK",
+    "type": "negative"
+  },
+  {
+    "id": 5,
+    "user": "registrar13",
+    "action": "db.students.findOne({studentId:1002})",
+    "expected": "Успех",
+    "actual": "Документ получен",
+    "result": "Позитивный тест OK",
+    "type": "positive"
+  },
+  {
+    "id": 6,
+    "user": "registrar13",
+    "action": "db.students.insertOne({...})",
+    "expected": "Успех",
+    "actual": "Документ вставлен",
+    "result": "Позитивный тест OK",
+    "type": "positive"
+  },
+  {
+    "id": 7,
+    "user": "registrar13",
+    "action": "db.students.updateOne(...)",
+    "expected": "Успех",
+    "actual": "Обновление выполнено",
+    "result": "Позитивный тест OK",
+    "type": "positive"
+  },
+  {
+    "id": 8,
+    "user": "registrar13",
+    "action": "db.students.deleteOne(...)",
+    "expected": "Успех",
+    "actual": "Удаление выполнено",
+    "result": "Позитивный тест OK",
+    "type": "positive"
+  },
+  {
+    "id": 9,
+    "user": "registrar13",
+    "action": "db.grades.findOne(...)",
+    "expected": "Unauthorized",
+    "actual": "Unauthorized",
+    "result": "Негативный тест OK",
+    "type": "negative"
+  },
+  {
+    "id": 10,
+    "user": "registrar13",
+    "action": "db.audit_events.findOne()",
+    "expected": "Unauthorized",
+    "actual": "Unauthorized",
+    "result": "Негативный тест OK",
+    "type": "negative"
+  },
+  {
+    "id": 11,
+    "user": "auditor13",
+    "action": "db.audit_events.find()",
+    "expected": "Успех",
+    "actual": "Документы получены",
+    "result": "Позитивный тест OK",
+    "type": "positive"
+  },
+  {
+    "id": 12,
+    "user": "auditor13",
+    "action": "db.audit_events.insertOne(...)",
+    "expected": "Unauthorized",
+    "actual": "Unauthorized",
+    "result": "Негативный тест OK",
+    "type": "negative"
+  },
+  {
+    "id": 13,
+    "user": "auditor13",
+    "action": "db.students.findOne(...)",
+    "expected": "Unauthorized",
+    "actual": "Unauthorized",
+    "result": "Негативный тест OK",
+    "type": "negative"
+  },
+  {
+    "id": 14,
+    "user": "auditor13",
+    "action": "db.grades.findOne()",
+    "expected": "Unauthorized",
+    "actual": "Unauthorized",
+    "result": "Негативный тест OK",
+    "type": "negative"
+  }
+]

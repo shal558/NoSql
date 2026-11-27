@@ -1,0 +1,23 @@
+[
+  {
+    "user": "viewer13",
+    "roles": [
+      { "role": "studentViewer", "db": "university_lab13" }
+    ],
+    "note": "Пароль задаётся интерактивно через passwordPrompt(). Не хранится в файлах."
+  },
+  {
+    "user": "registrar13",
+    "roles": [
+      { "role": "studentRegistrar", "db": "university_lab13" }
+    ],
+    "note": "Пароль задаётся интерактивно через passwordPrompt(). Не хранится в файлах."
+  },
+  {
+    "user": "auditor13",
+    "roles": [
+      { "role": "eventAuditor", "db": "university_lab13" }
+    ],
+    "note": "Пароль задаётся интерактивно через passwordPrompt(). Не хранится в файлах."
+  }
+]

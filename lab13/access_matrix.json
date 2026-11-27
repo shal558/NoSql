@@ -1,0 +1,30 @@
+{
+  "variant": 1,
+  "case": "Деканат",
+  "database": "university_lab13",
+  "collections": {
+    "working": "students",
+    "protected": "grades",
+    "audit": "audit_events"
+  },
+  "matrix": [
+    {
+      "role": "viewer",
+      "students": "чтение (find)",
+      "grades": "нет доступа",
+      "audit_events": "нет доступа"
+    },
+    {
+      "role": "registrar",
+      "students": "чтение/запись (find, insert, update, remove)",
+      "grades": "нет доступа",
+      "audit_events": "нет доступа"
+    },
+    {
+      "role": "auditor",
+      "students": "нет доступа",
+      "grades": "нет доступа",
+      "audit_events": "чтение (find)"
+    }
+  ]
+}

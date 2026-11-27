@@ -1,0 +1,6 @@
+[
+  { "event": "seed", "source": "lab", "ts": "2026-11-27T10:00:00Z", "user": "admin" },
+  { "event": "login", "source": "system", "ts": "2026-11-27T10:05:00Z", "user": "viewer13" },
+  { "event": "data_export", "source": "registrar", "ts": "2026-11-27T10:10:00Z", "user": "registrar13" },
+  { "event": "role_check", "source": "lab", "ts": "2026-11-27T10:15:00Z", "user": "auditor13" }
+]
