@@ -1,0 +1,27 @@
+{
+  "variant": 1,
+  "case": "Каталог курсов",
+  "collection": "courses",
+  "documents": 5000,
+  "seed": 42,
+  "fields": ["departmentId", "semester", "title", "credits", "teacherId"],
+  "access_patterns": [
+    {
+      "id": "AP-01",
+      "description": "Поиск курсов подразделения и семестра",
+      "query": {"departmentId": 10, "semester": 5},
+      "main": true
+    },
+    {
+      "id": "AP-02",
+      "description": "Поиск курса по идентификатору",
+      "query": {"_id": "..."}
+    },
+    {
+      "id": "AP-03",
+      "description": "Подсчёт курсов подразделения",
+      "query": {"departmentId": 10}
+    }
+  ],
+  "hypothesis": "Составной индекс {departmentId: 1, semester: 1} уменьшит число просмотренных документов и P95 чтения при данном распределении данных."
+}

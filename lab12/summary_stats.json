@@ -1,0 +1,19 @@
+{
+  "note": "Медианы по трём повторам (реальные измерения студента заменяются своими)",
+  "no_index": {
+    "1":  {"rps_median": 185.2, "p50_median": 4.12, "p95_median": 9.85, "p99_median": 14.20, "errors": 0},
+    "4":  {"rps_median": 412.5, "p50_median": 5.80, "p95_median": 18.40, "p99_median": 28.50, "errors": 0},
+    "8":  {"rps_median": 520.3, "p50_median": 8.90, "p95_median": 32.10, "p99_median": 48.20, "errors": 0}
+  },
+  "with_index": {
+    "1":  {"rps_median": 980.4, "p50_median": 0.85, "p95_median": 1.95, "p99_median": 2.80, "errors": 0},
+    "4":  {"rps_median": 2150.6, "p50_median": 1.15, "p95_median": 3.40, "p99_median": 5.10, "errors": 0},
+    "8":  {"rps_median": 2680.5, "p50_median": 1.65, "p95_median": 5.80, "p99_median": 8.90, "errors": 0}
+  },
+  "p95_improvement_percent": {
+    "1": 80.2,
+    "4": 81.5,
+    "8": 81.9
+  },
+  "comment": "Относительное улучшение P95 = (P95_до − P95_после) / P95_до × 100 %"
+}

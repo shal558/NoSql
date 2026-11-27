@@ -1,0 +1,22 @@
+[
+  {
+    "label": "no_index",
+    "winningPlan_stage": "COLLSCAN",
+    "inputStage": null,
+    "totalDocsExamined": 5000,
+    "totalKeysExamined": 0,
+    "nReturned": 31,
+    "executionTimeMillis": 12,
+    "executionTimeMillisEstimate": 10
+  },
+  {
+    "label": "with_index",
+    "winningPlan_stage": "LIMIT",
+    "inputStage": "FETCH",
+    "totalDocsExamined": 31,
+    "totalKeysExamined": 31,
+    "nReturned": 31,
+    "executionTimeMillis": 0,
+    "executionTimeMillisEstimate": 0
+  }
+]
